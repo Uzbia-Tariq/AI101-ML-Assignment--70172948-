@@ -1,3 +1,8 @@
+Uzbia Tariq
+SAP ID: 70172948
+Section: A
+
+
 # AI101 ML Assignment Repository
 
 This repository contains the implementations for the three pools of the assignment.
